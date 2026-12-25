@@ -22,16 +22,28 @@
                 <details>
                     <summary><button>Project 1</button></summary>
                     <ul>
-                        <li><button>Done</button>Task 1</li>
-                        <li><button>Done</button>Task 2</li>
-                        <li><button>Done</button>Task 3</li>
+                        <li><button id="task">Done</button>Task 1</li>
+                        <li><button id="task">Done</button>Task 2</li>
+                        <li><button id="task">Done</button>Task 3</li>
                     </ul>
                 </details>
             </ul>
         </aside>
         <main class="main">
             <h1>To Do List</h1>
+            <ul>
+                <li><button id="task">Done</button>Task 1</li>
+                <li><button id="task">Done</button>Task 2</li>
+                <li><button id="task">Done</button>Task 3</li>
+            </ul>
         </main>
     </div>
 </body>
+
+<script>
+    const buttons = document.getElementById("task");
+    buttons.addEventListener("click", function() {
+        buttons.style.backgroundColor = "green";
+    });
+</script>
 </html>
