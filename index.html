@@ -6,26 +6,30 @@
 
     <title>Project Manager</title>
     <style>
-
+        .layout {
+            display: grid;
+        }
     </style>
 </head>
 
 <body style="background-color: darkgrey;">
-    <aside class="sidebar">
-        <h1> Side Bar</h1>
-        <ul>
-            <details>
-                <summary>Project 1</summary>
-                <ul>
-                    <li><button>Done</button>Task 1</li>
-                    <li><button>Done</button>Task 2</li>
-                    <li><button>Done</button>Task 3</li>
-                </ul>
-            </details>
-        </ul>
-    </aside>
-    <main class="main">
-        <h1 align="center">To Do List</h1>
-    </main>
+    <div class="layout">
+        <aside class="sidebar">
+            <h1> Side Bar</h1>
+            <ul>
+                <details>
+                    <summary>Project 1</summary>
+                    <ul>
+                        <li><button>Done</button>Task 1</li>
+                        <li><button>Done</button>Task 2</li>
+                        <li><button>Done</button>Task 3</li>
+                    </ul>
+                </details>
+            </ul>
+        </aside>
+        <main class="main">
+            <h1 align="center">To Do List</h1>
+        </main>
+    </div>
 </body>
 </html>
